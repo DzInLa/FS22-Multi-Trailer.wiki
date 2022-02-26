@@ -1,4 +1,5 @@
 Welcome to the FS22-Multi-Trailer wiki!
+
 Attempting to create a FS22 mod of the following:
 
 ![EmbeddedImage (3)](https://user-images.githubusercontent.com/39014445/155851130-55500998-cd31-48e9-8277-ded8dbbdc6be.jpg)
