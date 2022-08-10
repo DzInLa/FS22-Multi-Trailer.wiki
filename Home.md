@@ -9,5 +9,5 @@ Attempting to create a FS22 mod of the following real life trailer:
 ![Kneel on Deck](https://user-images.githubusercontent.com/39014445/158288566-4eec844a-68fc-4558-b750-a0217539650b.png)
 ![20220331_222704](https://user-images.githubusercontent.com/39014445/161200109-aaeda189-f342-4421-849d-bfe4cf1090ab.png)
 ![20220331_200422](https://user-images.githubusercontent.com/39014445/161200142-a923c6f2-8596-4c75-a0de-e9b89885f5b9.png)
-![20220331_200855](https://user-images.githubusercontent.com/39014445/161200720-ec22c709-694c-40b0-80f1-00b310d2ea19.png)
+![ScreenShot_20220806100633](https://user-images.githubusercontent.com/39014445/183818916-8404d64c-6b32-4795-acdf-4eed323bccc8.png)
 
